@@ -14,7 +14,8 @@ EzMerch is a desktop tool for preparing artwork. Import PNG images, trim transpa
 - Add a dieline with adjustable distance and thickness.
 - Add a white bleed border with adjustable distance.
 - Resize individual stickers while preserving their aspect ratio.
-- Arrange multiple stickers on a sheet with adjustable margins and spacing.
+- Automatically pack multiple stickers on a sheet while preserving their aspect ratios, with adjustable margins and spacing.
+- Preview a kiss-cut sheet and move or resize stickers before exporting.
 - Work in pixels or millimeters, with configurable output resolution.
 - Export flattened PNG images or layered RGB PSD files.
 
@@ -63,10 +64,12 @@ Without resizing, artwork keeps its cropped pixel dimensions, with additional sp
 2. Set the sheet width, height, unit, and resolution in **Output Settings**.
 3. Set **Canvas Margin** for the space inside the sheet edges and **Sticker Spacing** for the gap between stickers.
 4. Optionally enable dielines and white bleed borders in the sticker settings.
-5. Choose `png` or `psd`, select an **Export File**, and click **Export**.
-6. Review the export results for the combined sheet.
+5. Click **Preview Sheet** to inspect the automatically arranged stickers. Drag a sticker to move it, or select it and drag its corner handle to resize it. Use **Undo** and **Redo** to review edits.
+6. Click **Apply** to keep a valid layout for export. Stickers turn red if they overlap, are too close together, or violate the sheet margin; resolve these issues before applying. If you close the preview with unapplied changes, choose whether to apply or discard them. Invalid changes cannot be applied; discard them or continue editing.
+7. Choose `png` or `psd`, select an **Export File**, and click **Export**.
+8. Review the export results for the combined sheet.
 
-EzMerch automatically arranges stickers in a grid and resizes each one to fit its cell while preserving its aspect ratio.
+EzMerch packs stickers according to their aspect ratios and available sheet space. Export uses the automatic layout or the last applied preview layout and rejects layouts with overlapping stickers, insufficient spacing, or margin violations.
 
 Millimeter measurements are converted to pixels using the output DPI. Choose the dimensions and resolution required for your intended print size.
 
@@ -74,5 +77,4 @@ Millimeter measurements are converted to pixels using the output DPI. Choose the
 
 - [ ] Provide executables for macOS and Linux.
 - [ ] Complete the command-line interface (CLI).
-- [ ] Improve space usage in kiss-cut sheet layouts beyond the current brute-force grid search.
 - [ ] Add smoothing and noise reduction for generated dielines and bleed borders.

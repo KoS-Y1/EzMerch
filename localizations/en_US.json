@@ -91,5 +91,17 @@
   "processing.load": "Loading images…",
   "processing.export": "Exporting…",
   "processing.error.title": "Processing failed",
-  "processing.error": "Processing could not finish.\n{message}"
+  "processing.error": "Processing could not finish.",
+
+  "preview.button": "Preview Sheet",
+  "preview.title": "Sheet Preview",
+  "processing.preview": "Generating sheet preview…",
+
+  "preview.undo": "Undo",
+  "preview.redo": "Redo",
+  "preview.apply": "Apply",
+  "preview.unapplied": "Apply changes before closing?",
+  "preview.invalid.unapplied": "The layout contains overlapping stickers, insufficient spacing, or margin violations. Discard these changes and keep the last applied layout?",
+  "preview.discard": "Discard",
+  "preview.cancel": "Cancel"
 }
