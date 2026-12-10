@@ -6,7 +6,7 @@ EzMerch 是一款用于处理美工素材的桌面工具。你可以导入 PNG �
 
 ## 下载
 
-- [下载 v0.1.0](https://github.com/KoS-Y1/EzMerch/releases/tag/v0.1.0)
+- [下载 v0.1.1](https://github.com/KoS-Y1/EzMerch/releases/tag/v0.1.1)
 
 ## 功能
 

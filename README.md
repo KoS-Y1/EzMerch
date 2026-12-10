@@ -6,7 +6,7 @@ EzMerch is a desktop tool for preparing artwork. Import PNG images, trim transpa
 
 ## Download
 
-- [Download v0.1.0](https://github.com/KoS-Y1/EzMerch/releases/tag/v0.1.0)
+- [Download v0.1.1](https://github.com/KoS-Y1/EzMerch/releases/tag/v0.1.1)
 
 ## Features
 
